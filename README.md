@@ -2,8 +2,8 @@
 
 <p align="center">
   <a href="https://scholar.google.com/citations?hl=zh-CN&amp;user=oElJeMUAAAAJ">Meizhong Wang</a><sup>1</sup>,
-  <a href="https://ruiqini.github.io/">Ruiqi Ni</a><sup>3</sup>,
   <a href="https://ntu-caokun.github.io/">Kun Cao</a><sup>1,2,*</sup>,
+  <a href="https://ruiqini.github.io/">Ruiqi Ni</a><sup>3</sup>,
   <a href="https://personal.ntu.edu.sg/elhxie/">Lihua Xie</a><sup>4</sup>,
   <a href="https://scholar.google.com/citations?user=QUTN3IwAAAAJ&amp;hl=zh-CN">Yiguang Hong</a><sup>1,2</sup>
 </p>
@@ -21,6 +21,10 @@
 </p>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/ICLR-2027-4b4054?style=plastic" alt="ICLR 2027">
+  <a href="https://arxiv.org/abs/2610.06331">
+    <img src="https://img.shields.io/badge/arXiv-2610.06331-b31b1b?style=plastic&amp;logo=arxiv&amp;logoColor=white" alt="arXiv">
+  </a>
   <a href="https://wmz1226.github.io/DexForge/">
     <img src="https://img.shields.io/badge/Project-Page-blue?style=plastic&amp;logo=googlechrome&amp;logoColor=white" alt="Project Page">
   </a>
@@ -31,6 +35,12 @@
     <img src="docs/assets/pipeline.svg" width="100%" alt="DexForge pipeline: hand-object reconstruction, ContactAware retargeting, and ForceAware dynamics optimization.">
   </a>
 </p>
+
+## News
+
+- **[Dec 2026]** DexForge is accepted to **ICLR 2027**.
+
+## Overview
 
 This repository contains the **retargeting component** of DexForge. It converts
 prepared MANO hand-object demonstrations into robot hand trajectories and
@@ -90,6 +100,19 @@ or `--mano-models /path/to/models` for externally stored MANO models.
 - [ContactAware](contactaware/README.md): input formats, kinematic retargeting, and contact guidance.
 - [ForceAware](forceaware/README.md): dynamics optimization, configuration, outputs, and replay.
 - [Simulator collision API](forceaware/third_party/comfree_warp/comfree_warp/geometry/README.md): mesh/GS queries, contact modes, and gradients.
+
+## Citation
+
+If you find DexForge useful in your research, please cite:
+
+```bibtex
+@article{wang2026dexforge,
+  title={DexForge: High-Fidelity Physics-Informed Dexterous Retargeting},
+  author={Wang, Meizhong and Cao, Kun and Ni, Ruiqi and Xie, Lihua and Hong, Yiguang},
+  journal={arXiv preprint arXiv:2610.06331},
+  year={2026}
+}
+```
 
 ## License
 

@@ -7,21 +7,22 @@
   <meta name="referrer" content="no-referrer">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
   <meta name="theme-color" content="#fffcff">
-  <meta name="description" content="DexForge is a differentiable physics-grounded framework for converting human video demonstrations into high-fidelity robot trajectories.">
-  <meta name="author" content="Meizhong Wang, Ruiqi Ni, Kun Cao, Lihua Xie, Yiguang Hong">
+  <meta name="description" content="DexForge (ICLR 2027) is a differentiable physics-grounded framework for converting human video demonstrations into high-fidelity robot trajectories.">
+  <meta name="author" content="Meizhong Wang, Kun Cao, Ruiqi Ni, Lihua Xie, Yiguang Hong">
   <title>DexForge: High-Fidelity Physics-Informed Dexterous Retargeting</title>
   <link rel="canonical" href="https://wmz1226.github.io/DexForge/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="DexForge: High-Fidelity Physics-Informed Dexterous Retargeting">
-  <meta property="og:description" content="A differentiable physics-grounded framework for converting human demonstrations into high-fidelity robot trajectories.">
+  <meta property="og:description" content="ICLR 2027. A differentiable physics-grounded framework for converting human demonstrations into high-fidelity robot trajectories.">
   <meta property="og:url" content="https://wmz1226.github.io/DexForge/">
   <meta name="twitter:card" content="summary">
   <link rel="icon" type="image/svg+xml" href="assets/mark.svg?v=cb354b55a6ec">
-  <link rel="stylesheet" href="assets/style.css?v=5688b812b66f">
+  <link rel="stylesheet" href="assets/style.css?v=134b97b13311">
   <script src="assets/results.js?v=8599dee1c0e2" defer></script>
   <script src="assets/wall.js?v=35a0a541c93f" defer></script>
   <script src="assets/app.js?v=0e4855e2f63b" defer></script>
   <script src="assets/real-world.js?v=50cb6cf69cd1" defer></script>
+  <script src="assets/citation.js?v=8369cde63fdb" defer></script>
 </head>
 <body>
   <button id="motion-toggle" class="motion-toggle" type="button" aria-label="Pause videos" aria-pressed="false">Ⅱ</button>
@@ -30,8 +31,8 @@
       <h1><span class="project-name">DexForge</span><span class="project-subtitle">High-Fidelity Physics-Informed<br class="title-break"> Dexterous Retargeting</span></h1>
       <p class="project-authors">
         <span><a href="https://scholar.google.com/citations?hl=zh-CN&amp;user=oElJeMUAAAAJ" target="_blank" rel="noopener noreferrer">Meizhong Wang</a><sup>1</sup></span>,
-        <span><a href="https://ruiqini.github.io/" target="_blank" rel="noopener noreferrer">Ruiqi Ni</a><sup>3</sup></span>,
         <span><a href="https://ntu-caokun.github.io/" target="_blank" rel="noopener noreferrer">Kun Cao</a><sup>1,2,*</sup></span>,
+        <span><a href="https://ruiqini.github.io/" target="_blank" rel="noopener noreferrer">Ruiqi Ni</a><sup>3</sup></span>,
         <span><a href="https://personal.ntu.edu.sg/elhxie/" target="_blank" rel="noopener noreferrer">Lihua Xie</a><sup>4</sup></span>,
         <span><a href="https://scholar.google.com/citations?user=QUTN3IwAAAAJ&amp;hl=zh-CN" target="_blank" rel="noopener noreferrer">Yiguang Hong</a><sup>1,2</sup></span>
       </p>
@@ -62,8 +63,11 @@
         </li>
       </ul>
       <p class="project-correspondence"><sup>*</sup> Corresponding author: <a href="https://ntu-caokun.github.io/" target="_blank" rel="noopener noreferrer">Kun Cao</a> · <a href="mailto:caokun@tongji.edu.cn">caokun@tongji.edu.cn</a></p>
+      <p class="project-venue"><a href="https://iclr.cc/Conferences/2027" target="_blank" rel="noopener noreferrer"><img src="assets/iclr.svg?v=be4192335912" width="107" height="89" alt="ICLR logo"><span>ICLR 2027</span></a></p>
       <nav class="project-actions" aria-label="Project links">
-        <a class="code-link" href="https://github.com/wmz1226/DexForge" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m6 5-5 5 5 5m8-10 5 5-5 5m-3-13-2 16"/></svg>Retargeting Code</a>
+        <a class="paper-link" href="https://arxiv.org/pdf/2610.06331" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 2.5h6.5L15 6v11.5H5z"/><path d="M11.5 2.5V6H15M7.5 10.5h5m-5 3h5"/></svg>Paper</a>
+        <a class="arxiv-link" href="https://arxiv.org/abs/2610.06331" target="_blank" rel="noopener noreferrer"><svg class="brand-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.8423 0a1.0037 1.0037 0 0 0-.922.6078c-.1536.3687-.0438.6275.2938 1.1113l6.9185 8.3597-1.0223 1.1058a1.0393 1.0393 0 0 0 .003 1.4229l1.2292 1.3135-5.4391 6.4444c-.2803.299-.4538.823-.2971 1.1986a1.0253 1.0253 0 0 0 .9585.635.9133.9133 0 0 0 .6891-.3405l5.783-6.126 7.4902 8.0051a.8527.8527 0 0 0 .6835.2597.9575.9575 0 0 0 .8777-.6138c.1577-.377-.017-.7502-.306-1.1407l-7.0518-8.3418 1.0632-1.13a.9626.9626 0 0 0 .0089-1.3165L4.6336.4639s-.3733-.4535-.768-.463zm0 .272h.0166c.2179.0052.4874.2715.5644.3639l.005.006.0052.0055 10.169 10.9905a.6915.6915 0 0 1-.0072.945l-1.0666 1.133-1.4982-1.7724-8.5994-10.39c-.3286-.472-.352-.6183-.2592-.841a.7307.7307 0 0 1 .6704-.4401Zm14.341 1.5701a.877.877 0 0 0-.6554.2418l-5.6962 6.1584 1.6944 1.8319 5.3089-6.5138c.3251-.4335.479-.6603.3247-1.0292a1.1205 1.1205 0 0 0-.9763-.689zm-7.6557 12.2823 1.3186 1.4135-5.7864 6.1295a.6494.6494 0 0 1-.4959.26.7516.7516 0 0 1-.706-.4669c-.1119-.2682.0359-.6864.2442-.9083l.0051-.0055.0047-.0055z"/></svg>arXiv</a>
+        <a class="code-link" href="https://github.com/wmz1226/DexForge" target="_blank" rel="noopener noreferrer"><svg class="brand-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>Code</a>
         <a class="results-link" href="#retargeting-results">Explore Results <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v14m-5-5 5 5 5-5"/></svg></a>
       </nav>
     </header>
@@ -103,6 +107,18 @@
       <h2 id="real-world-title">Real-World Open-Loop Transfer</h2>
       <div class="video-track real-video-track" tabindex="0" aria-label="Real-world open-loop transfer videos"></div>
       <div class="slider-controls"><button type="button" data-slide="previous" aria-label="Previous real-world video">‹&nbsp; Prev</button><input class="slide-range" type="range" min="0" max="1" step="any" value="0" aria-label="Slide real-world videos"><button type="button" data-slide="next" aria-label="Next real-world video">Next &nbsp;›</button></div>
+    </section>
+    <section id="citation" class="citation" aria-labelledby="citation-title">
+      <h2 id="citation-title">Citation</h2>
+      <div class="bibtex">
+        <button type="button" class="bibtex-copy" aria-label="Copy BibTeX">Copy</button>
+        <pre><code>@article{wang2026dexforge,
+  title={DexForge: High-Fidelity Physics-Informed Dexterous Retargeting},
+  author={Wang, Meizhong and Cao, Kun and Ni, Ruiqi and Xie, Lihua and Hong, Yiguang},
+  journal={arXiv preprint arXiv:2610.06331},
+  year={2026}
+}</code></pre>
+      </div>
     </section>
   </main>
 </body>

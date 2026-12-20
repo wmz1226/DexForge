@@ -82,16 +82,24 @@ body.wall-open{overflow:hidden}
 .affiliation-logo--srias img{position:absolute;left:-61.269147%;top:0;width:161.269147%;height:100%;max-width:none}
 .project-correspondence{margin:20px 0 0;color:#625969;font-size:14px;line-height:1.6}
 .project-correspondence sup{font-size:.8em}
+.project-venue{margin:16px 0 0;font-size:24px;font-weight:700;line-height:1.3;letter-spacing:.2px}
+.project-venue a{display:inline-flex;align-items:center;gap:10px;text-decoration:none}
+.project-venue img{width:auto;height:40px}
+/* Text in the green-to-blue of the ICLR mark, darkened for contrast on the page background. */
+.project-venue span{background:linear-gradient(90deg,#3c9a2c,#1c86b9);-webkit-background-clip:text;background-clip:text;color:transparent}
+.project-venue a:hover span{text-decoration:underline;text-decoration-color:#1c86b9;text-underline-offset:4px}
+.project-venue a:focus-visible{outline:2px solid #1c86b9;outline-offset:4px;border-radius:4px}
 @media(max-width:960px){.project-affiliations{grid-template-columns:repeat(2,minmax(0,1fr));max-width:680px}}
 @media(max-width:640px){.project-affiliations{grid-template-columns:minmax(0,1fr);max-width:320px;gap:24px;margin-top:24px}.project-correspondence{margin-top:24px}}
 .project-actions{display:flex;justify-content:center;flex-wrap:wrap;gap:12px;margin-top:28px}
 .project-actions a{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:44px;padding:10px 20px;border:1px solid #ded9df;border-radius:24px;text-decoration:none;font-size:14px;line-height:1.4;transition:background .18s,border-color .18s}
-.project-actions .code-link{background:#4b4054;border-color:#4b4054;color:#fffcff}
-.code-link:hover{background:#382f40}
+.project-actions .code-link,.project-actions .paper-link,.project-actions .arxiv-link{background:#4b4054;border-color:#4b4054;color:#fffcff}
+.code-link:hover,.paper-link:hover,.arxiv-link:hover{background:#382f40}
 .results-link{background:transparent;color:#625969}
 .results-link:hover{background:#eeebef;border-color:#c9c0ce}
 .project-actions a:focus-visible{outline:2px solid #8e8494;outline-offset:4px}
 .project-actions svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.project-actions svg.brand-icon{fill:currentColor;stroke:none}
 .project-abstract{max-width:860px;margin:0 auto 64px;padding-top:28px;border-top:1px solid #e6e0e8}
 .project-abstract h2{display:block;margin:0 0 16px;text-align:center;color:#4b4054;font-size:23px;font-weight:500;letter-spacing:-.5px}
 .project-abstract h2::after{display:none}
@@ -108,3 +116,9 @@ body.wall-open{overflow:hidden}
 @media(max-width:800px){.project-header{padding-top:20px}.project-abstract{margin-bottom:48px}}
 @media(max-width:540px){.project-header{padding-top:14px;margin-bottom:30px}.project-eyebrow{margin-bottom:18px;font-size:10px}.project-name{letter-spacing:-2px}.project-subtitle{max-width:360px;font-size:27px;letter-spacing:-.8px}.title-break{display:none}.project-actions{margin-top:24px;gap:10px}.project-actions a{font-size:13px;padding:10px 17px}.project-abstract{padding-top:24px;margin-bottom:40px}.project-abstract h2{font-size:21px}.project-abstract p{font-size:15px;line-height:1.75}}
 @media(max-width:540px){.method-overview{margin-bottom:40px}.method-overview h2{font-size:23px;margin-bottom:20px}.pipeline-link{padding:8px;border-radius:6px}.method-overview figcaption{margin-top:20px;font-size:14px;line-height:1.75}}
+.citation{margin-top:64px;scroll-margin-top:28px}
+.bibtex{position:relative;border:1px solid #e6e0e8;border-radius:12px;background:#f8f5f9}
+.bibtex pre{margin:0;padding:22px 26px;overflow-x:auto;color:#4b4054;font:13.5px/1.75 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.bibtex-copy{position:absolute;top:12px;right:12px;min-width:64px;border:1px solid #ded9df;border-radius:16px;background:#fffcff;color:#625969;font-size:12px;padding:5px 14px;transition:background .18s,border-color .18s}
+.bibtex-copy:hover{background:#eeebef;border-color:#c9c0ce}
+@media(max-width:540px){.project-venue{font-size:21px}.project-venue img{height:30px}.citation{margin-top:40px}.bibtex pre{padding:44px 16px 18px;font-size:12px}}
