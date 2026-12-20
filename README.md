@@ -21,7 +21,6 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/ICLR-2027-4b4054?style=plastic" alt="ICLR 2027">
   <a href="https://arxiv.org/abs/2610.06331">
     <img src="https://img.shields.io/badge/arXiv-2610.06331-b31b1b?style=plastic&amp;logo=arxiv&amp;logoColor=white" alt="arXiv">
   </a>
